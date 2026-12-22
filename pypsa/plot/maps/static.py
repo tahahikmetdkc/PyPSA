@@ -840,7 +840,7 @@ class MapPlotter:
         y_min, y_max : float
             The y-axis extent of the plot
         target_area_fraction : float, optional
-            Desired fraction of plot area to be covered by all circles (default: 0.3)
+            Desired fraction of plot area to be covered by all circles (default: 0.1)
 
         Returns
         -------
@@ -989,7 +989,7 @@ class MapPlotter:
         branch_components : list, default n.branch_components
             Branch components to be plotted
         bus_size : float/dict/pandas.Series
-            Sizes of bus points, defaults to 1e-2. If a multiindexed Series is passed,
+            Sizes of bus points, defaults to 2e-2. If a multiindexed Series is passed,
             the function will draw pies for each bus (first index level) with
             segments of different color (second index level). Such a Series is ob-
             tained by e.g. n.generators.groupby(['bus', 'carrier']).p_nom.sum()
@@ -1054,13 +1054,13 @@ class MapPlotter:
         transformer_flow : str/callable/dict/pandas.Series/Network.snapshots, default None
             Flow to be for each transformer branch. See line_flow for more information.
         transformer_color : str/pandas.Series
-            Colors for the transfomer, defaults to 'orange'.
+            Colors for the transformer, defaults to 'orange'.
         transformer_cmap : mcolors.Colormap/str|dict
             If transformer_color are floats, this color map will assign the colors.
         transformer_cmap_norm : matplotlib.colors.Normalize|matplotlib.colors.*Norm
             The norm applied to the transformer_cmap.
         transformer_alpha : str/pandas.Series
-            Alpha for the transfomer, defaults to 1.
+            Alpha for the transformer, defaults to 1.
         transformer_width : dict/pandas.Series
             Widths of transformer, defaults to 1.5
 
@@ -1073,7 +1073,7 @@ class MapPlotter:
         Returns
         -------
         dict: collections of matplotlib objects
-            2D dictinary with the following keys:
+            2D dictionary with the following keys:
             - 'nodes'
                 - 'Bus': Collection of bus points
             - 'branches' (for each branch component)
