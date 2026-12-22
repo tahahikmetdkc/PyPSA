@@ -154,13 +154,13 @@ def iplot(
     link_color : str/pandas.Series
         Colors for the links, defaults to 'darkseagreen'.
     transformer_color : str/pandas.Series
-        Colors for the transfomer, defaults to 'orange'.
+        Colors for the transformer, defaults to 'orange'.
     line_width : dict/pandas.Series
-        Widths of lines, defaults to 1.5
+        Widths of lines, defaults to 3
     link_width : dict/pandas.Series
-        Widths of links, defaults to 1.5
+        Widths of links, defaults to 3
     transformer_width : dict/pandas.Series
-        Widths of transformer, defaults to 1.5
+        Widths of transformer, defaults to 3
     line_text : pandas.Series
         Text for lines, defaults to line names.
     link_text : pandas.Series
@@ -175,9 +175,9 @@ def iplot(
     title : string
         Graph title
     size : None|tuple
-        Tuple specifying width and height of figure; e.g. (width, heigh).
+        Tuple specifying width and height of figure; e.g. (width, height).
     branch_components : list of str
-        Branch components to be plotted, defaults to Line and Link.
+        Branch components to be plotted, defaults to n.branch_components.
     iplot : bool, default True
         Automatically do an interactive plot of the figure.
     jitter : None|float
@@ -1549,7 +1549,7 @@ class PydeckPlotter:
             Series of link flows indexed by link names, defaults to 0. If 0, no arrows will be created.
             If a float is provided, it will be used as a constant flow for all links.
         link_color : str/dict/pandas.Series
-            Colors for the links, defaults to 'darkseagreen'.
+            Colors for the links, defaults to 'darkorange'.
         link_cmap : matplotlib.colors.Colormap/str, default 'viridis'
             If link_color are floats, this color map will assign the colors.
         link_cmap_norm : matplotlib.colors.Normalize|matplotlib.colors.*Norm
@@ -1562,7 +1562,7 @@ class PydeckPlotter:
             Series of transformer flows indexed by transformer names, defaults to 0. If 0, no arrows will be created.
             If a float is provided, it will be used as a constant flow for all transformers.
         transformer_color : str/dict/pandas.Series
-            Colors for the transformers, defaults to 'orange'.
+            Colors for the transformers, defaults to 'purple'.
         transformer_cmap : matplotlib.colors.Colormap/str
             If transformer_color are floats, this color map will assign the colors.
         transformer_cmap_norm : matplotlib.colors.Normalize|matplotlib.colors.*Norm
