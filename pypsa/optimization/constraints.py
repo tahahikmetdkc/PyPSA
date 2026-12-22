@@ -1564,7 +1564,7 @@ def define_nodal_balance_constraints(
         Set of snapshots for which to define the constraints
     piecewise_options : list[PiecewiseOptions]
         Options to override default piecewise constraint settings.
-    transmission_losses : int | dict, default 0
+    transmission_losses : bool | int | dict, default False
         If truthy, transmission losses are considered in the power balance.
     buses : Sequence | None, default None
         Subset of buses for which to define constraints; if None, all buses are used
