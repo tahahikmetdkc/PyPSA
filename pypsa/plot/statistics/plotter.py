@@ -306,7 +306,7 @@ class StatisticPlotter(_StatisticPlotterBase):
         facet_row : str | None, default: None
             Whether to create subplots with conditional subsets of the data. See
             `seaborn.objects.Plot.facet` for more information.
-        stacked : bool, default: False
+        stacked : bool, default: True
             Whether to stack the bars. See `seaborn.objects.Stack` for more
         query : str | None, default: None
             Pandas query string to filter the data before plotting. E.g. "value > 0".
@@ -706,7 +706,7 @@ class StatisticInteractivePlotter(_StatisticPlotterBase):
             Whether to create subplots with conditional subsets of the data.
         facet_row : str | None, default: None
             Whether to create subplots with conditional subsets of the data.
-        stacked : bool, default: False
+        stacked : bool, default: True
             Whether to stack the bars or areas.
         query : str | None, default: None
             Pandas query string to filter the data before plotting. E.g. "value > 0".
