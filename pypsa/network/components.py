@@ -779,14 +779,10 @@ class NetworkComponentsMixin(_NetworkABC):
             `n.components.<component>.defaults`. You can also use the alias
             [`n.c`][pypsa.Network.c] for [`n.components`][pypsa.Network.components].
 
-        Parameters
-        ----------
-        component_name : string
-
         Returns
         -------
         pandas.DataFrame
-            Component attributes informations.
+            Component attributes information.
 
         """
         return Dict({value.name: value.defaults for value in self.components})
