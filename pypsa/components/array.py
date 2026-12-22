@@ -256,10 +256,6 @@ class ComponentsArrayMixin(_ComponentsABC):
 
         Parameters
         ----------
-        c : pypsa.Components
-            Components instance
-        component : string
-            Component object name, e.g. 'Generator' or 'Link'
         attr : string
             Attribute name
         snapshots : pandas.Index
@@ -360,8 +356,6 @@ class ComponentsArrayMixin(_ComponentsABC):
 
         Parameters
         ----------
-        c : pypsa.Components
-            Components instance
         attr : str
             Attribute name to retrieve, can be an operational shorthand (e.g., "max_pu")
             or the full attribute name (e.g., "p_max_pu")
