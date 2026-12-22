@@ -797,8 +797,8 @@ class SpatialClusteringMixin:
             Final number of clusters desired.
         buses_i: None | pandas.Index, default=None
             Subset of buses to cluster. If None, all buses are considered.
-        branch_components: List, default=["Line", "Link"]
-            Subset of all branch_components in the network.
+        branch_components: List, default=None
+            Subset of all branch_components in the network. If None, all branch_components are considered.
         feature: None | pandas.DataFrame, default=None
             Feature to be considered for the clustering.
             The DataFrame must be indexed with buses_i.
@@ -1199,7 +1199,7 @@ def busmap_by_hac(
     buses_i: None | pandas.Index, default=None
         Subset of buses to cluster. If None, all buses are considered.
     branch_components: List, default=None
-        Subset of all branch_components in the network.
+        Subset of all branch_components in the network. If None, all branch_components are considered.
     feature: None | pandas.DataFrame, default=None
         Feature to be considered for the clustering.
     affinity: str or Callable, default='euclidean'
@@ -1313,8 +1313,8 @@ def hac_clustering(  # noqa: D417
         Final number of clusters desired.
     buses_i: None | pandas.Index, default=None
         Subset of buses to cluster. If None, all buses are considered.
-    branch_components: List, default=["Line", "Link"]
-        Subset of all branch_components in the network.
+    branch_components: List, default=None
+        Subset of all branch_components in the network. If None, all branch_components are considered.
     feature: None | pandas.DataFrame, default=None
         Feature to be considered for the clustering.
         The DataFrame must be indexed with buses_i.
