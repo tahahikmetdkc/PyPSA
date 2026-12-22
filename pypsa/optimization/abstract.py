@@ -502,7 +502,7 @@ class OptimizationAbstractMixin(OptimizationAbstractMGAMixin):
             iteration += 1
 
         logger.info(
-            "Deleting model instance `n.model` from previour run to reclaim memory."
+            "Deleting model instance `n.model` from previous run to reclaim memory."
         )
         del n.model
         gc.collect()
