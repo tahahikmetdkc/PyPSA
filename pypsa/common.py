@@ -641,8 +641,8 @@ def list_as_string(
         The input sequence to be converted.
     prefix : str, optional
         String to prepend to each line, by default "".
-    style : {'same-line', 'bullet-list'}, optional
-        Output format style, by default "same-line".
+    style : {'comma-separated', 'bullet-list'}, optional
+        Output format style, by default "comma-separated".
 
     Returns
     -------
